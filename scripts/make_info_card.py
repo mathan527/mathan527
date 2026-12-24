@@ -42,7 +42,7 @@ PURPLE = "#bc8cff"
 # ("gap",)                     -> vertical space
 ROWS = [
     ("host",),
-    ("kv", "Now",    "Full Stack Dev Intern @ VistaLane"),
+    ("kv", "Now",    "SDE Intern @ JA Assure"),
     ("kv", "Edu",    "B.Tech CSE (Core), SRMIST · 3rd Yr"),
     ("kv", "Focus",  "Full Stack · AI/ML · Open Source"),
     ("gap",),
